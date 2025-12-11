@@ -81,13 +81,13 @@ Run the Jupyter notebook provided in the repository.
 
 Executing the notebook will:
 
-Train the neural network.
+Train the neural network
 
-Compute calibration metrics before and after temperature scaling.
+Compute calibration metrics before and after temperature scaling
 
-Generate the reliability diagrams used in the tutorial.
+Generate the reliability diagrams used in the tutorial
 
-All figures and quantitative results in the report are reproducible from the notebook.
+All figures and quantitative results in the report are reproducible from the notebook
 
 ## Repository Structure
 
