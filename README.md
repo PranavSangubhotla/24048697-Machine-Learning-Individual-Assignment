@@ -64,6 +64,9 @@ In addition, reliability diagrams are used to visually assess calibration qualit
 
 ## How to Run
 
+Make a copy of Git Repository
+  Git clone https://github.com/PranavSangubhotla/24048697-Machine-Learning-Individual-Assignment.git
+
 Install the required dependencies:
 
 TensorFlow
@@ -78,15 +81,13 @@ Run the Jupyter notebook provided in the repository.
 
 Executing the notebook will:
 
-Train the neural network
+Train the neural network.
 
-Compute calibration metrics before and after temperature scaling
+Compute calibration metrics before and after temperature scaling.
 
-Generate the reliability diagrams used in the tutorial
+Generate the reliability diagrams used in the tutorial.
 
 All figures and quantitative results in the report are reproducible from the notebook.
-
-
 
 ## Repository Structure
 
